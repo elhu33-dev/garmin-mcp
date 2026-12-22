@@ -21,7 +21,7 @@
   // Optional: to pin one address when the Worker has several (say a custom domain and workers.dev),
   // add  "vars": { "PUBLIC_URL": "https://your.domain" }  above.
   "vars": {
-  "ALLOWED_GITHUB_LOGIN": "DEIN-GITHUB-NAME",
+  "ALLOWED_GITHUB_LOGIN": "elhu33-dev",
   "PUBLIC_URL": "https://garmin-mcp.elhu33.workers.dev"
 }
 }
