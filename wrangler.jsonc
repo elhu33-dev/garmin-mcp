@@ -12,7 +12,7 @@
   "kv_namespaces": [
     // No id needed: Wrangler and the Deploy button create the namespace on first deploy.
     { "binding": "OAUTH_KV","id": "d2c0ea8ee21b4c4e8169fb337a52c4c8" }
-  ]
+  ],
   // Secrets (set in the dashboard or with `npx wrangler secret put NAME`; never commit them):
   //   ALLOWED_GITHUB_LOGIN  – your GitHub username, the only account allowed to sign in
   //   GARMIN_API_KEY        – Garmin Connect personal API key
